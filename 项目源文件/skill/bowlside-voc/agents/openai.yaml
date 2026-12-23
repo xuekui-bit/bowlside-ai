@@ -1,0 +1,4 @@
+interface:
+  display_name: "碗边评论复核"
+  short_description: "用本地模型整理宠食评论，导出优先转交项、原句编号和待复核清单"
+  default_prompt: "请用 $bowlside-voc 分析这份已脱敏的中文宠食评论并生成可追溯的复核简报。"

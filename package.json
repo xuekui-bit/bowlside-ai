@@ -1,0 +1,19 @@
+{
+  "name": "bowlside-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "碗边 · 宠食 AI 应用原型与演示内容制作",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node 项目源文件/tools/build.cjs 交付",
+    "test": "node 项目源文件/tests/unit.cjs && node 项目源文件/tests/skill.cjs",
+    "ui": "node 项目源文件/tests/browser.cjs 交付/02-碗边-AI应用互动作品集.html 制作与验证/tmp/shots",
+    "assets": "node 项目源文件/tools/assets.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "sharp": "0.35.6"
+  }
+}
